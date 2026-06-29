@@ -1,0 +1,14 @@
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\bin\Debug\net10.0\Vowels search task.exe
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\bin\Debug\net10.0\Vowels search task.deps.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\bin\Debug\net10.0\Vowels search task.runtimeconfig.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\bin\Debug\net10.0\Vowels search task.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\bin\Debug\net10.0\Vowels search task.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\Vowels search task.GeneratedMSBuildEditorConfig.editorconfig
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\Vowels search task.AssemblyInfoInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\Vowels search task.AssemblyInfo.cs
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\Vowels search task.csproj.CoreCompileInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\Vowels search task.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\refint\Vowels search task.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\Vowels search task.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\Vowels search task.genruntimeconfig.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Vowels Search\Vowels search task\obj\Debug\net10.0\ref\Vowels search task.dll

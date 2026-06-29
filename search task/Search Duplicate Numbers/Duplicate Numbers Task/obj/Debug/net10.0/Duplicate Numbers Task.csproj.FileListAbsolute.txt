@@ -1,0 +1,14 @@
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\bin\Debug\net10.0\Duplicate Numbers Task.exe
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\bin\Debug\net10.0\Duplicate Numbers Task.deps.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\bin\Debug\net10.0\Duplicate Numbers Task.runtimeconfig.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\bin\Debug\net10.0\Duplicate Numbers Task.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\bin\Debug\net10.0\Duplicate Numbers Task.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\Duplicate Numbers Task.GeneratedMSBuildEditorConfig.editorconfig
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\Duplicate Numbers Task.AssemblyInfoInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\Duplicate Numbers Task.AssemblyInfo.cs
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\Duplicate Numbers Task.csproj.CoreCompileInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\Duplicate Numbers Task.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\refint\Duplicate Numbers Task.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\Duplicate Numbers Task.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\Duplicate Numbers Task.genruntimeconfig.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\search task\Search Duplicate Numbers\Duplicate Numbers Task\obj\Debug\net10.0\ref\Duplicate Numbers Task.dll

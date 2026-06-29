@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Duplicate Numbers Task/1.0.0": {
+        "runtime": {
+          "Duplicate Numbers Task.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Duplicate Numbers Task/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

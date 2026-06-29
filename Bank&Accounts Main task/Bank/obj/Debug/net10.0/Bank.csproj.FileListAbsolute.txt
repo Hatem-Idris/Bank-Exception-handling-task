@@ -1,0 +1,14 @@
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\bin\Debug\net10.0\Bank.exe
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\bin\Debug\net10.0\Bank.deps.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\bin\Debug\net10.0\Bank.runtimeconfig.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\bin\Debug\net10.0\Bank.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\bin\Debug\net10.0\Bank.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\Bank.GeneratedMSBuildEditorConfig.editorconfig
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\Bank.AssemblyInfoInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\Bank.AssemblyInfo.cs
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\Bank.csproj.CoreCompileInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\Bank.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\refint\Bank.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\Bank.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\Bank.genruntimeconfig.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 8\التاسك\Bank&Accounts\Bank\obj\Debug\net10.0\ref\Bank.dll

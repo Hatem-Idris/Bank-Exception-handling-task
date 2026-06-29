@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\bank\u0026accounts\\bank\\accountutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|solutionrelative:bank\\accountutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\bank\u0026accounts\\bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|solutionrelative:bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\bank\u0026accounts\\bank\\trustaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|solutionrelative:bank\\trustaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\bank\u0026accounts\\bank\\checkingaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|solutionrelative:bank\\checkingaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\bank\u0026accounts\\bank\\savingsaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|solutionrelative:bank\\savingsaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\bank\u0026accounts\\bank\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D3FB511-4FC0-1365-F48B-D7ACC9C389B3}|Bank\\Bank.csproj|solutionrelative:bank\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountUtil.cs",
+              "DocumentMoniker": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\AccountUtil.cs",
+              "RelativeDocumentMoniker": "Bank\\AccountUtil.cs",
+              "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\AccountUtil.cs",
+              "RelativeToolTip": "Bank\\AccountUtil.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBwAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:47:00.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrustAccount.cs",
+              "DocumentMoniker": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\TrustAccount.cs",
+              "RelativeDocumentMoniker": "Bank\\TrustAccount.cs",
+              "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\TrustAccount.cs",
+              "RelativeToolTip": "Bank\\TrustAccount.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA6wDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:46:52.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckingAccount.cs",
+              "DocumentMoniker": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\CheckingAccount.cs",
+              "RelativeDocumentMoniker": "Bank\\CheckingAccount.cs",
+              "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\CheckingAccount.cs",
+              "RelativeToolTip": "Bank\\CheckingAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:46:44.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SavingsAccount.cs",
+              "DocumentMoniker": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\SavingsAccount.cs",
+              "RelativeDocumentMoniker": "Bank\\SavingsAccount.cs",
+              "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\SavingsAccount.cs",
+              "RelativeToolTip": "Bank\\SavingsAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:46:29.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Account.cs",
+              "DocumentMoniker": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\Account.cs",
+              "RelativeDocumentMoniker": "Bank\\Account.cs",
+              "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\Account.cs",
+              "RelativeToolTip": "Bank\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:46:06.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\Program.cs",
+              "RelativeDocumentMoniker": "Bank\\Program.cs",
+              "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 8\\\u0627\u0644\u062A\u0627\u0633\u0643\\Bank\u0026Accounts\\Bank\\Program.cs",
+              "RelativeToolTip": "Bank\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T22:42:37.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
